@@ -67,8 +67,8 @@ Sou desenvolvedor com foco em **Engenharia de IA**, explorando como transformar 
 ## GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrohmdev&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Pedro" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrohmdev&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por Pedro" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pedrohmdev&theme=transparent" alt="Estatísticas do GitHub de Pedro" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrohmdev&theme=transparent" alt="Linguagens mais usadas por Pedro" />
 </div>
 
 <div align="center">
