@@ -4,7 +4,7 @@
 
 ### Engenharia de IA · Marketplaces · Desenvolvimento de software
 
-<a href="https://pedromendonca2.github.io/">
+<a href="https://pedrohmdev.github.io/pedromendonca2.github.io/">
   <img src="https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfólio" />
 </a>
 <a href="https://www.linkedin.com/in/pedro-henrique-mendon%C3%A7a-23932426a">
@@ -28,7 +28,7 @@ Sou desenvolvedor com foco em **Engenharia de IA**, explorando como transformar 
 
 - 🔭 Trabalhando e construindo aplicações de Engenharia de IA.
 - 🛒 Desenvolvendo soluções e automações para marketplaces.
-- 🌐 Portfólio: [pedromendonca2.github.io](https://pedromendonca2.github.io/)
+- 🌐 Portfólio: [pedrohmdev.github.io](https://pedrohmdev.github.io/pedromendonca2.github.io/)
 - 📫 Contato: [mendonca.phsm@gmail.com](mailto:mendonca.phsm@gmail.com)
 - 🐍 Curiosidade: [você sabe de onde vem o nome Python?](https://www.youtube.com/watch?v=VnaN2hYOM8k)
 
@@ -67,21 +67,21 @@ Sou desenvolvedor com foco em **Engenharia de IA**, explorando como transformar 
 ## GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pedromendonca2&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Pedro" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedromendonca2&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por Pedro" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrohmdev&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de Pedro" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrohmdev&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por Pedro" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=pedromendonca2&theme=transparent&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub de Pedro" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=pedrohmdev&theme=transparent&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub de Pedro" />
 </div>
 
 ## Contribuições
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedromendonca2/pedromendonca2/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedromendonca2/pedromendonca2/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/pedromendonca2/pedromendonca2/output/github-contribution-grid-snake.svg" alt="Animação do gráfico de contribuições do GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedrohmdev/pedromendonca2/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedrohmdev/pedromendonca2/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/pedrohmdev/pedromendonca2/output/github-contribution-grid-snake.svg" alt="Animação do gráfico de contribuições do GitHub" />
   </picture>
 </div>
 
